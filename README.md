@@ -1,1 +1,2 @@
-# Pih-hole-Tips
+# Pih-hole-notes
+Pi-hole setup is easy, get an old hardware get it to post and install an debian server on it installation process is fairly easy tutorial should be fine and pihole gives NTP errors which is not that important you just disable it and get rid of it, also if anything happens to the server itself dont forget to put local ip of the pihole machine as an primary dns server so that it automatically makes all your network route through pihole filters lastly https://firebog.net/ has the best lists I could find online.
